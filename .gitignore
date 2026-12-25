@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.venv/
+*.pt
+output/
+assets/candidates/
+assets/*.mp4
+!assets/sample.mp4
+.env
