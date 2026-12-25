@@ -1,0 +1,11 @@
+# Calibrated for the bundled sample clip (1920x1080 aerial expressway).
+# For your own camera, adjust the ROI, line position and the speed
+# calibration constant. Speed is an estimate, not a measurement.
+weights: yolo11l.pt
+confidence: 0.2
+imgsz: 1280
+roi_x_min: 350
+roi_x_max: 1700
+roi_y_min: 200
+line_y: 620
+metres_per_pixel_at_line: 0.045
